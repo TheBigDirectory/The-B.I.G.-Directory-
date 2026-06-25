@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<!-- saved from url=(0138)https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#mission -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The B.I.G. Directory — The Black &amp; Indigenous Growth Directory</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #0a0a0a; color: #f0f0f0; }
+
+    /* NAV */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 60px; background: #0a0a0a; border-bottom: 1px solid #222;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .logo { font-size: 1.5rem; font-weight: 800; color: #c9a84c; letter-spacing: 1px; }
+    .logo span { color: #fff; }
+    nav ul { list-style: none; display: flex; gap: 32px; }
+    nav ul li a { color: #ccc; text-decoration: none; font-size: 0.95rem; transition: color 0.2s; }
+    nav ul li a:hover { color: #c9a84c; }
+    .nav-cta {
+      background: #c9a84c; color: #0a0a0a; padding: 10px 22px;
+      border-radius: 6px; font-weight: 700; text-decoration: none;
+      font-size: 0.9rem; transition: background 0.2s;
+    }
+    .nav-cta:hover { background: #e2c068; }
+
+    /* HERO */
+    .hero {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 80px 60px; gap: 60px; background: linear-gradient(135deg, #0a0a0a 60%, #1a1200);
+    }
+    .hero-text { max-width: 560px; }
+    .hero-tag {
+      display: inline-block; background: #c9a84c22; color: #c9a84c;
+      border: 1px solid #c9a84c55; padding: 6px 16px; border-radius: 20px;
+      font-size: 0.8rem; font-weight: 600; margin-bottom: 20px; letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .hero h1 { font-size: 3rem; font-weight: 900; line-height: 1.15; margin-bottom: 20px; }
+    .hero h1 span { color: #c9a84c; }
+    .hero p { font-size: 1.1rem; color: #bbb; line-height: 1.7; margin-bottom: 32px; }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary {
+      background: #c9a84c; color: #0a0a0a; padding: 14px 28px;
+      border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem;
+    }
+    .btn-secondary {
+      border: 1px solid #c9a84c; color: #c9a84c; padding: 14px 28px;
+      border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem;
+    }
+    .hero-stats {
+      display: flex; gap: 32px; margin-top: 40px; flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-num { font-size: 1.8rem; font-weight: 800; color: #c9a84c; }
+    .stat-label { font-size: 0.8rem; color: #888; margin-top: 4px; }
+
+    /* MOCKUP CARD */
+    .hero-mockup {
+      background: #161616; border: 1px solid #2a2a2a; border-radius: 16px;
+      padding: 24px; min-width: 300px; max-width: 340px;
+    }
+    .mockup-header { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+    .mockup-dot { width: 10px; height: 10px; border-radius: 50%; background: #c9a84c; }
+    .mockup-title { font-size: 0.85rem; color: #888; }
+    .mockup-card {
+      background: #1e1e1e; border-radius: 10px; padding: 14px; margin-bottom: 10px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .mockup-avatar {
+      width: 40px; height: 40px; border-radius: 8px; background: #c9a84c22;
+      border: 1px solid #c9a84c55; display: flex; align-items: center;
+      justify-content: center; font-size: 1.1rem; flex-shrink: 0;
+    }
+    .mockup-info { flex: 1; }
+    .mockup-name { font-size: 0.85rem; font-weight: 700; color: #f0f0f0; }
+    .mockup-cat { font-size: 0.75rem; color: #888; margin-top: 2px; }
+    .mockup-badge {
+      font-size: 0.65rem; background: #c9a84c22; color: #c9a84c;
+      border: 1px solid #c9a84c55; padding: 2px 8px; border-radius: 10px; font-weight: 600;
+    }
+
+    /* SECTION HEADERS */
+    .section { padding: 80px 60px; }
+    .section-label {
+      text-align: center; font-size: 0.8rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: #c9a84c; margin-bottom: 12px;
+    }
+    .section-title {
+      text-align: center; font-size: 2.2rem; font-weight: 800; margin-bottom: 16px;
+    }
+    .section-sub {
+      text-align: center; color: #888; font-size: 1rem; max-width: 600px;
+      margin: 0 auto 48px;
+    }
+
+    /* WHY JOIN */
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .why-card {
+      background: #111; border: 1px solid #222; border-radius: 12px; padding: 28px;
+      transition: border-color 0.2s;
+    }
+    .why-card:hover { border-color: #c9a84c55; }
+    .why-icon { font-size: 2rem; margin-bottom: 14px; }
+    .why-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 0.9rem; color: #888; line-height: 1.6; }
+
+    /* OPPORTUNITIES */
+    .opp-section { background: #0d0d0d; }
+    .opp-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+    .opp-list { display: flex; flex-direction: column; gap: 16px; }
+    .opp-item {
+      background: #111; border: 1px solid #222; border-radius: 10px; padding: 20px 24px;
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    .opp-num {
+      font-size: 1.2rem; font-weight: 800; color: #c9a84c; min-width: 32px;
+    }
+    .opp-item h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 4px; }
+    .opp-item p { font-size: 0.85rem; color: #888; }
+
+    /* MEMBERSHIP TIERS */
+    .tiers-card {
+      background: #111; border: 1px solid #2a2a2a; border-radius: 16px; padding: 32px;
+    }
+    .tiers-card h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: 20px; color: #c9a84c; }
+    .tier {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 0; border-bottom: 1px solid #1e1e1e;
+    }
+    .tier:last-of-type { border-bottom: none; }
+    .tier-name { font-weight: 700; font-size: 0.95rem; }
+    .tier-price { font-weight: 800; color: #c9a84c; font-size: 1rem; }
+    .tier-desc { font-size: 0.8rem; color: #888; margin-top: 3px; }
+    .founding-banner {
+      background: #c9a84c22; border: 1px solid #c9a84c55; border-radius: 8px;
+      padding: 14px 18px; margin-top: 20px; text-align: center;
+    }
+    .founding-banner p { font-size: 0.85rem; color: #c9a84c; font-weight: 600; }
+    .tier-btn {
+      display: inline-block; margin-top: 8px; padding: 7px 16px;
+      border-radius: 6px; font-size: 0.78rem; font-weight: 700;
+      text-decoration: none; transition: opacity 0.2s;
+    }
+    .tier-btn:hover { opacity: 0.85; }
+    .tier-btn.free { background: #1e1e1e; color: #c9a84c; border: 1px solid #c9a84c55; }
+    .tier-btn.paid { background: #c9a84c; color: #0a0a0a; }
+
+    /* WHO CAN JOIN */
+    .who-section { background: #0d0d0d; }
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .who-card {
+      border-radius: 16px; padding: 36px; border: 2px solid;
+    }
+    .who-card.list { background: #0f0d00; border-color: #c9a84c55; }
+    .who-card.browse { background: #000f0f; border-color: #36929255; }
+    .who-badge {
+      display: inline-block; padding: 5px 14px; border-radius: 20px;
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; margin-bottom: 18px;
+    }
+    .who-badge.gold { background: #c9a84c22; color: #c9a84c; border: 1px solid #c9a84c55; }
+    .who-badge.teal { background: #36929222; color: #7ad7ef; border: 1px solid #36929255; }
+    .who-card h3 { font-size: 1.4rem; font-weight: 800; margin-bottom: 12px; }
+    .who-card h3 span.gold { color: #c9a84c; }
+    .who-card h3 span.teal { color: #7ad7ef; }
+    .who-card > p { font-size: 0.95rem; color: #aaa; line-height: 1.7; margin-bottom: 20px; }
+    .who-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .who-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.9rem; color: #ccc; }
+    .who-list li::before { content: "✓"; font-weight: 800; flex-shrink: 0; }
+    .who-list li.gold-check::before { color: #c9a84c; }
+    .who-list li.teal-check::before { color: #7ad7ef; }
+    .who-note {
+      margin-top: 16px; padding: 12px 16px; border-radius: 8px;
+      font-size: 0.82rem; font-weight: 600;
+    }
+    .who-note.gold { background: #c9a84c22; color: #c9a84c; border: 1px solid #c9a84c44; }
+    .who-note.teal { background: #36929222; color: #7ad7ef; border: 1px solid #36929244; }
+
+    /* TESTIMONIALS */
+    .testimonials { background: #0a0a0a; }
+    .test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .test-card {
+      background: #111; border: 1px solid #222; border-radius: 12px; padding: 28px;
+    }
+    .stars { color: #c9a84c; font-size: 1rem; margin-bottom: 14px; }
+    .test-card p { font-size: 0.9rem; color: #bbb; line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .test-author { display: flex; align-items: center; gap: 12px; }
+    .test-avatar {
+      width: 38px; height: 38px; border-radius: 50%; background: #c9a84c33;
+      border: 1px solid #c9a84c55; display: flex; align-items: center;
+      justify-content: center; font-size: 1rem;
+    }
+    .test-name { font-weight: 700; font-size: 0.85rem; }
+    .test-biz { font-size: 0.75rem; color: #888; }
+
+    /* MISSION */
+    .mission-section {
+      background: linear-gradient(135deg, #1a1200, #0a0a0a);
+      text-align: center; padding: 80px 60px;
+    }
+    .mission-section h2 { font-size: 2rem; font-weight: 800; margin-bottom: 20px; }
+    .mission-section h2 span { color: #c9a84c; }
+    .mission-section p { color: #aaa; max-width: 680px; margin: 0 auto 40px; font-size: 1.05rem; line-height: 1.8; }
+    .mission-values { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; margin-bottom: 40px; }
+    .value-pill {
+      background: #c9a84c22; border: 1px solid #c9a84c55; color: #c9a84c;
+      padding: 8px 20px; border-radius: 20px; font-size: 0.85rem; font-weight: 600;
+    }
+
+    /* CTA */
+    .cta-section { background: #c9a84c; padding: 80px 60px; text-align: center; }
+    .cta-section h2 { font-size: 2.4rem; font-weight: 900; color: #0a0a0a; margin-bottom: 16px; }
+    .cta-section p { color: #3a2800; font-size: 1.05rem; margin-bottom: 36px; }
+    .cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .cta-btn-dark {
+      background: #0a0a0a; color: #c9a84c; padding: 14px 32px;
+      border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem;
+    }
+    .cta-btn-outline {
+      border: 2px solid #0a0a0a; color: #0a0a0a; padding: 14px 32px;
+      border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #050505; padding: 40px 60px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-top: 1px solid #1a1a1a; flex-wrap: wrap; gap: 16px;
+    }
+    .footer-logo { font-size: 1.2rem; font-weight: 800; color: #c9a84c; }
+    footer p { font-size: 0.8rem; color: #555; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 0.8rem; color: #555; text-decoration: none; }
+    .footer-links a:hover { color: #c9a84c; }
+
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      nav ul { display: none; }
+      .hero { flex-direction: column; padding: 50px 24px; }
+      .hero h1 { font-size: 2.2rem; }
+      .hero-mockup { min-width: unset; width: 100%; }
+      .section { padding: 60px 24px; }
+      .why-grid, .test-grid { grid-template-columns: 1fr; }
+      .opp-layout { grid-template-columns: 1fr; }
+      .mission-section, .cta-section { padding: 60px 24px; }
+      footer { padding: 32px 24px; flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">B.I.G.<span> Directory</span></div>
+  <ul>
+    <li><a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#why">Why Join</a></li>
+    <li><a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#opportunities">Opportunities</a></li>
+    <li><a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#who">Who Can Join</a></li>
+    <li><a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#mission">Our Mission</a></li>
+    <li><a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#testimonials">Stories</a></li>
+  </ul>
+  <a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#join" class="nav-cta">Join the Directory</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-tag">The Black &amp; Indigenous Growth Directory</div>
+    <h1>Where <span>Black &amp; Indigenous</span> Businesses Thrive Together</h1>
+    <p>The B.I.G. Directory is the premier platform connecting Black and Indigenous-owned businesses with consumers, allies, and corporations nationwide — open to everyone to browse, but built exclusively for Black &amp; Indigenous entrepreneurs to list and grow.</p>
+    <div class="hero-btns">
+      <a href="https://buy.stripe.com/cNieV6ga83zB7e1azXe3e01" target="_blank" class="btn-primary">List My Business</a>
+      <a href="https://buy.stripe.com/14AcMY6zyfij2XLazXe3e02" target="_blank" class="btn-secondary">Browse Free</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">12K+</div>
+        <div class="stat-label">Members</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">48</div>
+        <div class="stat-label">States Represented</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">$2M+</div>
+        <div class="stat-label">Circulated in Community</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-mockup">
+    <div class="mockup-header">
+      <div class="mockup-dot"></div>
+      <div class="mockup-title">B.I.G. Directory — Member Listings</div>
+    </div>
+    <div class="mockup-card">
+      <div class="mockup-avatar">💇</div>
+      <div class="mockup-info">
+        <div class="mockup-name">Crown &amp; Glory Studio</div>
+        <div class="mockup-cat">Beauty &amp; Wellness · Atlanta, GA</div>
+      </div>
+      <div class="mockup-badge">Verified</div>
+    </div>
+    <div class="mockup-card">
+      <div class="mockup-avatar">🍽️</div>
+      <div class="mockup-info">
+        <div class="mockup-name">Roots &amp; Spice Kitchen</div>
+        <div class="mockup-cat">Food &amp; Beverage · Houston, TX</div>
+      </div>
+      <div class="mockup-badge">Featured</div>
+    </div>
+    <div class="mockup-card">
+      <div class="mockup-avatar">📐</div>
+      <div class="mockup-info">
+        <div class="mockup-name">Ironwood Design Co.</div>
+        <div class="mockup-cat">Architecture &amp; Design · Phoenix, AZ</div>
+      </div>
+      <div class="mockup-badge">Verified</div>
+    </div>
+    <div class="mockup-card">
+      <div class="mockup-avatar">💻</div>
+      <div class="mockup-info">
+        <div class="mockup-name">NativeStack Tech</div>
+        <div class="mockup-cat">Technology · Seattle, WA</div>
+      </div>
+      <div class="mockup-badge">Featured</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY JOIN -->
+<section class="section" id="why">
+  <div class="section-label">Why The B.I.G. Directory</div>
+  <h2 class="section-title">Built for Our Community. Built for Growth.</h2>
+  <p class="section-sub">Everything you need to get discovered, connect with other entrepreneurs, and build lasting economic power.</p>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">📋</div>
+      <h3>Business Directory</h3>
+      <p>Get your business listed and discovered by thousands of community members actively seeking to support Black &amp; Indigenous-owned businesses.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🤝</div>
+      <h3>Community Networking</h3>
+      <p>Connect with like-minded entrepreneurs, potential partners, mentors, and collaborators who understand your journey.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">💰</div>
+      <h3>Funding &amp; Resources</h3>
+      <p>Access grants, funding opportunities, and financial resources curated specifically for Black and Indigenous business owners.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📣</div>
+      <h3>Marketing Support</h3>
+      <p>Amplify your brand through community-driven marketing, featured listings, and promotional opportunities across the platform.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📊</div>
+      <h3>Business Analytics</h3>
+      <p>Track your visibility, profile views, and engagement with built-in analytics tools designed to help you grow smarter.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🎓</div>
+      <h3>Mentorship &amp; Education</h3>
+      <p>Learn from experienced entrepreneurs through workshops, webinars, and a mentorship network committed to lifting as they climb.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OPPORTUNITIES -->
+<section class="section opp-section" id="opportunities">
+  <div class="section-label">What's Available</div>
+  <h2 class="section-title">Opportunities Made for You</h2>
+  <p class="section-sub">The B.I.G. Directory opens doors that were once closed — from corporate partnerships to community-driven commerce.</p>
+  <div class="opp-layout">
+    <div class="opp-list">
+      <div class="opp-item">
+        <div class="opp-num">01</div>
+        <div>
+          <h4>Corporate Partnership Deals</h4>
+          <p>Connect with corporations actively seeking diverse suppliers and Black &amp; Indigenous vendors for procurement opportunities.</p>
+        </div>
+      </div>
+      <div class="opp-item">
+        <div class="opp-num">02</div>
+        <div>
+          <h4>Community Loyalty Program</h4>
+          <p>Earn and redeem loyalty points when you shop within the directory — keeping dollars circulating in our community.</p>
+        </div>
+      </div>
+      <div class="opp-item">
+        <div class="opp-num">03</div>
+        <div>
+          <h4>B2B Marketplace</h4>
+          <p>Buy, sell, and collaborate with other Black &amp; Indigenous businesses in a dedicated peer-to-peer marketplace.</p>
+        </div>
+      </div>
+      <div class="opp-item">
+        <div class="opp-num">04</div>
+        <div>
+          <h4>Events &amp; Summits</h4>
+          <p>Attend and exhibit at community pop-ups, business summits, and virtual networking events powered by the B.I.G. network.</p>
+        </div>
+      </div>
+    </div>
+    <div class="tiers-card">
+      <h3>Membership Tiers</h3>
+      <div class="tier">
+        <div>
+          <div class="tier-name">Community Browser</div>
+          <div class="tier-desc">Open to everyone — browse &amp; support</div>
+          <a href="https://buy.stripe.com/14AcMY6zyfij2XLazXe3e02" target="_blank" class="tier-btn free">Get Started Free →</a>
+        </div>
+        <div class="tier-price">Free</div>
+      </div>
+      <div class="tier">
+        <div>
+          <div class="tier-name">Business Listing ✦ B&amp;I Only</div>
+          <div class="tier-desc">List your business + analytics access</div>
+          <a href="https://buy.stripe.com/cNieV6ga83zB7e1azXe3e01" target="_blank" class="tier-btn paid">Join Now →</a>
+        </div>
+        <div class="tier-price">$19/mo</div>
+      </div>
+      <div class="tier">
+        <div>
+          <div class="tier-name">Growth Member ✦ B&amp;I Only</div>
+          <div class="tier-desc">Featured listing + full platform access</div>
+          <a href="https://buy.stripe.com/fZu14g3nmc67buh0Zne3e00" target="_blank" class="tier-btn paid">Join Now →</a>
+        </div>
+        <div class="tier-price">$49/mo</div>
+      </div>
+      <div class="founding-banner">
+        <p>🏆 Founding Member Bonus — Black &amp; Indigenous business owners who join now lock in lifetime discounted rates before public launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO CAN JOIN -->
+<section class="section who-section" id="who">
+  <div class="section-label">Membership Eligibility</div>
+  <h2 class="section-title">Who Can Join The B.I.G. Directory?</h2>
+  <p class="section-sub">We are a community-first platform — open for everyone to discover and support, exclusively built for Black &amp; Indigenous business owners to list and grow.</p>
+  <div class="who-grid">
+    <div class="who-card list">
+      <div class="who-badge gold">List a Business</div>
+      <h3><span class="gold">Black &amp; Indigenous</span> Business Owners Only</h3>
+      <p>Business listings are exclusively reserved for Black-owned and Indigenous-owned businesses — no exceptions. This is our commitment to protecting and amplifying our community.</p>
+      <ul class="who-list">
+        <li class="gold-check">Black-owned businesses (sole proprietors to corporations)</li>
+        <li class="gold-check">Indigenous-owned businesses and tribal enterprises</li>
+        <li class="gold-check">Black &amp; Indigenous co-owned businesses</li>
+        <li class="gold-check">Available in all 50 states — any city, any industry</li>
+      </ul>
+      <div class="who-note gold">✦ Self-certification required at signup. Listings are subject to community review.</div>
+    </div>
+    <div class="who-card browse">
+      <div class="who-badge teal">Browse &amp; Support</div>
+      <h3>Open to <span class="teal">Everyone</span> — Nationwide</h3>
+      <p>Anyone can create a free account to browse the directory, discover businesses, and support the community — no matter where you live or your background.</p>
+      <ul class="who-list">
+        <li class="teal-check">Consumers looking to support Black &amp; Indigenous businesses</li>
+        <li class="teal-check">Corporations &amp; organizations seeking diverse vendors</li>
+        <li class="teal-check">Allies, advocates, and community supporters</li>
+        <li class="teal-check">Open to all 50 states — anyone, anywhere</li>
+      </ul>
+      <div class="who-note teal">✦ Free browsing access for all — no credit card required.</div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="mission-section" id="mission">
+  <div class="section-label">Our Mission</div>
+  <h2>Growing <span>Together.</span> Building <span>Generational Wealth.</span></h2>
+  <p>The B.I.G. Directory — The Black &amp; Indigenous Growth Directory — was founded on one belief: when we support each other, we all rise. Our mission is to close the economic gap by creating a dedicated space where Black and Indigenous entrepreneurs can be seen, supported, and celebrated.</p>
+  <div class="mission-values">
+    <div class="value-pill">Economic Empowerment</div>
+    <div class="value-pill">Cultural Pride</div>
+    <div class="value-pill">Community First</div>
+    <div class="value-pill">Generational Wealth</div>
+    <div class="value-pill">Inclusive Growth</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials" id="testimonials">
+  <div class="section-label">Member Stories</div>
+  <h2 class="section-title">Real Businesses. Real Growth.</h2>
+  <p class="section-sub">Hear from the entrepreneurs already building through The B.I.G. Directory.</p>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"Since joining The B.I.G. Directory, I've landed three corporate contracts I never would have found on my own. This platform is a game changer for Black business owners."</p>
+      <div class="test-author">
+        <div class="test-avatar">👩🏾</div>
+        <div>
+          <div class="test-name">Tamara J.</div>
+          <div class="test-biz">Tamara J. Consulting · Chicago, IL</div>
+        </div>
+      </div>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"As an Indigenous business owner, I finally feel seen. The B.I.G. Directory gave me access to a network that truly gets the challenges we face — and is actively working to fix them."</p>
+      <div class="test-author">
+        <div class="test-avatar">👨🏽</div>
+        <div>
+          <div class="test-name">Marcus R.</div>
+          <div class="test-biz">Red Earth Leather Co. · Tulsa, OK</div>
+        </div>
+      </div>
+    </div>
+    <div class="test-card">
+      <div class="stars">★★★★★</div>
+      <p>"I doubled my customer base in 90 days. The exposure from a featured listing and the loyalty program keeps my regulars coming back and sends new clients my way constantly."</p>
+      <div class="test-author">
+        <div class="test-avatar">👩🏿</div>
+        <div>
+          <div class="test-name">Keisha M.</div>
+          <div class="test-biz">Melanin &amp; Mahogany Boutique · Atlanta, GA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="join">
+  <h2>Your Business Belongs Here.</h2>
+  <p>Black &amp; Indigenous business owner? List your business and start growing today. Everyone else — browse free and support the community.</p>
+  <div class="cta-btns">
+    <a href="https://buy.stripe.com/cNieV6ga83zB7e1azXe3e01" target="_blank" class="cta-btn-dark">List My Business — B&amp;I Owners</a>
+    <a href="https://buy.stripe.com/14AcMY6zyfij2XLazXe3e02" target="_blank" class="cta-btn-outline">Browse Free — Open to All</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">B.I.G. Directory</div>
+  <p>© 2026 The B.I.G. Directory — The Black &amp; Indigenous Growth Directory. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#">Privacy Policy</a>
+    <a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#">Terms of Service</a>
+    <a href="https://us.chat-img.sintra.ai/cb2b0b2e-a052-4bff-866b-9e8751bc5a31/632ec135-88a7-429b-b06f-f6c239f523e4/big-directory-landing.html#">Contact</a>
+  </div>
+</footer>
+
+
+
+</body></html>
